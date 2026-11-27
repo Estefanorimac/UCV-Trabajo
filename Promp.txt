@@ -1,0 +1,41 @@
+Crea una aplicación web full-stack llamada Talento Sin Barreras (empleabilidad inclusiva).ObjetivoPlataforma de búsqueda de empleo que conecta candidatos y empresas mediante habilidades reales y compatibilidad de entorno laboral, en lugar de solo títulos o experiencia formal. Está pensada para personas con discapacidad, personas neurodivergentes y jóvenes/adultos sin experiencia previa.Tecnologías y ejecución
+Monorepo o estructura clara con frontend y backend.
+Usar pnpm.
+Comandos:
+pnpm dev → levanta frontend + backend en desarrollo
+pnpm start → levanta la aplicación en producción
+
+El servicio debe poder correr online (configurar CORS, variables de entorno y puerto correctamente).
+Base de datos simple (SQLite, PostgreSQL o la que sea más fácil de levantar). Puede ser con Prisma o similar.
+Tipos de usuario
+Candidato
+Empresa
+Ambos deben poder registrarse e iniciar sesión. Quien tenga el proyecto debe poder crear cuentas de ambos tipos.Funcionalidades básicas obligatoriasCandidato
+Registro e inicio de sesión (correo + contraseña).
+Completar perfil: habilidades, intereses, experiencia (aunque sea informal) y preferencias.
+Demostrar habilidades: sección con ejercicios o preguntas breves (puede ser formulario simple por ahora).
+Definir condiciones de trabajo: modalidad (presencial/remoto/híbrido), horarios y ajustes de accesibilidad que necesita.
+Explorar empleos: ver vacantes con porcentaje de compatibilidad y razón del match.
+Postular a empleos.
+Empresa
+Registro e inicio de sesión.
+Publicar vacantes (título, descripción, habilidades requeridas y condiciones del entorno).
+Ver candidatos que hicieron match con sus vacantes.
+General
+Página de inicio similar a esta idea:
+Logo: TSB – Talento Sin Barreras
+Título principal: “El empleo empieza por lo que sabes hacer.”
+Botones: “Crear mi perfil” y “Explorar empleos”
+Sección “¿Cómo funciona?” con 3 pasos.
+Mensaje de privacidad: no es necesario indicar diagnóstico médico.
+
+Diseño limpio, moderno y accesible (buen contraste, botones grandes, navegación clara).
+Panel básico según el tipo de usuario.
+Matching básicoCalcula un porcentaje simple de compatibilidad entre las habilidades/preferencias del candidato y los requisitos de la vacante (puede ser por coincidencia de palabras clave o campos seleccionados).Requisitos técnicos mínimos
+Autenticación funcional para ambos roles.
+Rutas protegidas.
+API REST clara.
+Frontend consumiendo el backend.
+Código ordenado y comentado en las partes importantes.
+README con instrucciones de instalación y cómo ejecutar con pnpm dev y pnpm start.
+Genera el proyecto completo, funcional y listo para correr. Prioriza que sea básico pero completo y que ambos tipos de usuario puedan registrarse y usar la plataforma.

@@ -1,0 +1,12 @@
+{
+  "name": "talento-sin-barreras",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel --if-present dev",
+    "start": "pnpm --filter @tsb/web build && pnpm --filter @tsb/api start",
+    "seed": "pnpm --filter @tsb/api seed"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
